@@ -33,14 +33,14 @@ print('ASV table')
 file = paste("CN19S_",marker,"_otu_filtered.csv", sep='')
 filepath = paste(data_directory, file, sep='')
 print(filepath)
-otu.c <- read_csv(filepath) %>% rename('ASV' = 1)
+otu.c <- read_csv(filepath) %>% dplyr::rename('ASV' = 1)
 
 #taxa table
 print('taxa table')
 file = paste("CN19S_",marker,"_taxa_filtered.csv", sep='')
 filepath = paste(data_directory, file, sep='')
 print(filepath)
-tax.c <- read_csv(filepath) %>% rename('ASV' = 1)
+tax.c <- read_csv(filepath) %>% dplyr::rename('ASV' = 1)
 
 #metadata table
 print('metadata table')
@@ -48,20 +48,20 @@ print('metadata table')
 file = paste("CN19S_",marker,"_meta_filtered.csv", sep='')
 filepath = paste(data_directory, file, sep='')
 print(filepath)
-samp.c <- read_csv(filepath) %>% rename('SampleID' = 1)
+samp.c <- read_csv(filepath) %>% dplyr::rename('SampleID' = 1)
 
 #OTU table long format with percent total reads
 potu.c <- otu.c %>%
   tidyr::pivot_longer( -ASV, names_to ='SampleID',values_to = 'reads' ) %>%
-  group_by(SampleID) %>%
-  mutate(per_tot = reads / sum(reads) *100) %>%
-  ungroup() %>%
-  arrange(-reads)
+  dplyr::group_by(SampleID) %>%
+  dplyr::mutate(per_tot = reads / sum(reads) *100) %>%
+  dplyr::ungroup() %>%
+  dplyr::arrange(-reads)
 head(potu.c)
 
 # Import species ecological categories that have been manually determined
 
-filepath = "data/metadata/CN19S_Taxa_Categories.csv"
+filepath = "data/metadata/Ecological_categories_041326.csv"
 # species designations tibble:
 sp_desig <- read_csv(filepath)
 
@@ -140,6 +140,50 @@ meta %<>%
 meta %<>% 
   mutate(SAMPLING_rdepth = case_when(is.na(SAMPLING_rdepth) ~ depth,
                                      TRUE ~ SAMPLING_rdepth))
+
+# plot samples taken through time and depth:
+# by sampling platform:
+
+p <- meta %>%
+  ggplot(aes(x=local_time, y=depth,fill=SAMPLING_platform)) +
+  geom_point(shape=21)+
+  scale_y_reverse() +
+  facet_grid(SAMPLING_platform~.)
+p
+
+# over 24-hr period with depth
+df <- meta %>%
+  dplyr::mutate(count=1) %>%
+  #mutate(depth_group = ntile(depth, 40))%>%
+  dplyr::group_by(hour, depth_bin) %>%
+  dplyr::mutate(sum_count=sum(count)) %>%
+  dplyr::ungroup() %>%
+  select(hour, depth_bin, depth, sum_count)
+  
+p <- df %>%
+  ggplot(aes(x=hour, y=depth_bin, size=sum_count, fill=sum_count)) +
+  geom_point(shape=21) +
+  # flip y axis with categorical data
+  scale_y_discrete(limits = rev)
+p
+
+# plot samples taken through time and depth:
+# over full experiment
+df <- meta %>%
+  dplyr::mutate(count=1) %>%
+  #mutate(depth_group = ntile(depth, 40))%>%
+  dplyr::group_by(hour,day, depth_bin) %>%
+  dplyr::mutate(sum_count=sum(count)) %>%
+  dplyr::ungroup() %>%
+  select(hour,day, depth_bin, depth, sum_count)
+
+p <- df %>%
+  ggplot(aes(x=hour, y=depth_bin,fill=sum_count)) +
+  geom_point(shape=21) +
+  facet_grid(day~.) +
+  # flip y axis with categorical data
+  scale_y_discrete(limits = rev)
+p
 
 
 # Merged ASV table -------------------------------------
@@ -323,6 +367,662 @@ filename = paste(plot_directory, marker,'_Meso_lineplots.svg', sep='')
 #print('Plot of top 20 Genus average by month:')
 print(filename)
 ggsave(filename,height = 8, width =8, units = 'in')
+
+
+# ASVs within a single genus/species? ----------------------
+# most abundant ASVs?
+steno <- potu.c %>% full_join(species_label) %>%
+  filter(Genus=='Stenobrachius')
+top5 <- steno %>% 
+  full_join(meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  group_by(ASV) %>%
+  mutate(sum_per_tot = sum(per_tot)) %>%
+  ungroup() %>%
+  distinct(ASV, sum_per_tot ) %>%
+  arrange(-sum_per_tot) %>%
+  top_n(5)
+  
+
+# Stenobrachius
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(x=-depth, y=per_tot,shape = diel, linetype = diel, color=ASV))+
+  geom_point(aes(color=diel))+
+  facet_wrap(~ASV, nrow=2) +
+  geom_smooth( span=0.6)+
+  coord_flip()+
+  labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# One ASV through time ------------------------
+
+steno <- potu.c %>% full_join(species_label) %>%
+  filter(Genus=='Stenobrachius')
+top5 <- steno %>% 
+  full_join(meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  group_by(ASV) %>%
+  mutate(sum_per_tot = sum(per_tot)) %>%
+  ungroup() %>%
+  distinct(ASV, sum_per_tot ) %>%
+  arrange(-sum_per_tot) %>%
+  top_n(5)
+
+# ASV_6 or ASV_23?
+library(plyr)
+# Stenobrachius
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=local_time,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=local_time,size = per_tot, color=diel))+
+  geom_point(aes(color=ASV), alpha=0.6)+
+  #geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  #facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# location?
+
+bp_top <- full_join(steno, meta %>% select(SampleID, decimalLongitude, decimalLatitude,night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  ggplot(aes(y=decimalLatitude, x=decimalLongitude,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+
+# time of day + depth
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time, hour),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=hour,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# calc mean proportion and number of samples
+df <- dplyr::full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time, hour, ESP),  by = c("SampleID")) %>%
+  dplyr::right_join(top5 %>% select(ASV)) %>%
+  #dplyr::filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  dplyr::filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  #dplyr::filter(ESP == 'CTD') %>%
+  # proportion of hits?
+  dplyr::mutate(count=1) %>%
+  dplyr::group_by(depth, hour, ASV) %>%
+  dplyr::mutate(mean_prop = mean(per_tot)) %>%
+  dplyr::mutate(count_prop = sum(count)) %>%
+  #dplyr::summarize(count =n()) %>%
+  dplyr::ungroup()
+
+
+bp_top <- df %>%
+  filter(per_tot >0) %>%
+  ggplot(aes(y=-depth, x=hour,size = mean_prop, color=diel))+
+  geom_point(aes(color=diel), alpha=0.8, subset = .(per_tot!=0))+
+  geom_point(data=df,color='black',size=0.1) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+bp_top <- df %>%
+  filter(per_tot >0) %>%
+  ggplot(aes(y=-depth, x=hour,size = count_prop, color=diel))+
+  geom_point(aes(color=diel), alpha=0.8, subset = .(per_tot!=0))+
+  geom_point(data=df,color='black',size=0.1) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# Diaphus ---------------------
+library(tibble)
+steno <- potu.c %>% full_join(species_label) %>%
+  filter(Genus=='Diaphus')
+
+top5 <- steno %>% 
+  full_join(meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  dplyr::group_by(ASV) %>%
+  dplyr::mutate(sum_per_tot = sum(per_tot)) %>%
+  dplyr::ungroup() %>%
+  dplyr::distinct(ASV, sum_per_tot ) %>%
+  arrange(-sum_per_tot) %>%
+  dplyr::top_n(5)
+
+
+# Diaphus
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(x=-depth, y=per_tot,shape = diel, linetype = diel, color=ASV))+
+  geom_point(aes(color=diel))+
+  facet_wrap(~ASV, nrow=2) +
+  geom_smooth( span=0.6)+
+  coord_flip()+
+  labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# ASV_7
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_7')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=local_time,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# location?
+
+bp_top <- full_join(steno, meta %>% select(SampleID, decimalLongitude, decimalLatitude,night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_7')) %>%
+  ggplot(aes(y=decimalLatitude, x=decimalLongitude,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# time of day + depth
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time, hour),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_7')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=hour,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# calc mean proportion and number of samples
+df <- dplyr::full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time, hour, ESP),  by = c("SampleID")) %>%
+  dplyr::right_join(top5 %>% select(ASV)) %>%
+  #dplyr::filter(ASV %in% c('ASV_6', 'ASV_23')) %>%
+  dplyr::filter(ASV %in% c('ASV_7')) %>%
+  #dplyr::filter(ESP == 'CTD') %>%
+  # proportion of hits?
+  dplyr::mutate(count=1) %>%
+  dplyr::group_by(depth, hour, ASV) %>%
+  dplyr::mutate(mean_prop = mean(per_tot)) %>%
+  dplyr::mutate(count_prop = sum(count)) %>%
+  #dplyr::summarize(count =n()) %>%
+  dplyr::ungroup() %>%
+  # rescale'size' of count from 0-100
+  dplyr::mutate(count_prop_scaled = count_prop/max(count_prop) *100)
+
+
+bp_top <- df %>%
+  filter(per_tot >0) %>%
+  ggplot(aes(y=-depth, x=hour,size = mean_prop, color=diel))+
+  geom_point(aes(color=diel), alpha=0.8, subset = .(per_tot!=0))+
+  #geom_point(data=df,color='black',size=0.1) +
+  geom_point(data=df,aes(size=count_prop_scaled),color='black', shape=21) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+bp_top <- df %>%
+  filter(per_tot >0) %>%
+  ggplot(aes(y=-depth, x=hour,size = count_prop, color=diel))+
+  geom_point(aes(color=diel), alpha=0.8, subset = .(per_tot!=0))+
+  geom_point(data=df,color='black',size=0.1) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+# Leuroglossus ---------------------
+
+steno <- potu.c %>% full_join(species_label) %>%
+  filter(Genus=='Leuroglossus')
+
+top5 <- steno %>% 
+  full_join(meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  dplyr::group_by(ASV) %>%
+  dplyr::mutate(sum_per_tot = sum(per_tot)) %>%
+  dplyr::ungroup() %>%
+  dplyr::distinct(ASV, sum_per_tot ) %>%
+  arrange(-sum_per_tot) %>%
+  dplyr::top_n(5)
+
+
+# Leuroglossus
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(x=-depth, y=per_tot,shape = diel, linetype = diel, color=ASV))+
+  geom_point(aes(color=diel))+
+  facet_wrap(~ASV, nrow=2) +
+  geom_smooth( span=0.6)+
+  coord_flip()+
+  labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# ASV_5
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_5')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=local_time,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  #facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# location?
+
+bp_top <- full_join(steno, meta %>% select(SampleID, decimalLongitude, decimalLatitude,night_label, depth_bin2, diel, depth, local_time),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_5')) %>%
+  ggplot(aes(y=decimalLatitude, x=decimalLongitude,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
+
+# time of day + depth
+bp_top <- full_join(steno, meta %>% select(SampleID, night_label, depth_bin2, diel, depth, local_time, hour),  by = c("SampleID")) %>%
+  right_join(top5 %>% select(ASV)) %>%
+  filter(ASV %in% c('ASV_5')) %>%
+  # right_join(top_taxa %>% select(Species)) %>% #limit to top identified mesopelagic taxa
+  #filter(diel %in% c('day', 'night')) %>%  # just keep samples taken during the day and night
+  #mutate(across(diel, str_replace, 'day', 'z_day')) %>%
+  #mutate(across(diel, str_replace, 'night', 'z_night')) %>%
+  #ggplot(aes(x=-depth, y=per_tot,color = Species))+
+  ggplot(aes(y=-depth, x=hour,size = per_tot, color=diel))+
+  geom_point(aes(color=diel))+
+  geom_point(color='black',size=0.8, subset = .(per_tot %in% c(0))) +
+  facet_wrap(~ASV, nrow=1) +
+  #geom_smooth( span=0.6)+
+  #coord_flip()+
+  #labs(x="",y="Percent Total Reads")+
+  theme_minimal() +
+  guides(fill=guide_legend(ncol=2)) +
+  scale_color_manual(values = paletteDayNightSp, name = "") +
+  theme(
+    #legend
+    legend.position="bottom",legend.direction="vertical",
+    #legend.text=element_text(colour=textcol,size=8,face="bold"),
+    #legend.key.height=grid::unit(0.3,"cm"),
+    #legend.key.width=grid::unit(0.3,"cm"),
+    #legend.title=element_text(colour=textcol,size=8,face="bold"),
+    axis.text.x = element_text(angle = 90, vjust = 0.5, hjust=1,size=5,colour=textcol),
+    axis.text.y=element_text(size=6,colour=textcol),
+    axis.title.y = element_text(size=6),
+    plot.background=element_blank(),
+    panel.border=element_blank(),
+    panel.grid.minor = element_blank(),
+    panel.grid.major = element_line(size = .25),
+    plot.margin=margin(0.1,0.1,0.1,0.1,"cm"),
+    plot.title=element_blank())
+bp_top
 
 # Number of Samples by Depth Bin--------
 

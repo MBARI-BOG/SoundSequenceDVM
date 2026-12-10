@@ -65,7 +65,7 @@ head(potu.c)
 
 # Import species ecological categories that have been manually determined
 
-filepath = "data/metadata/CN19S_Taxa_Categories.csv"
+filepath = "data/metadata/Ecological_categories_041326.csv"
 # species designations tibble:
 sp_desig <- read_csv(filepath)
 
@@ -344,6 +344,7 @@ for (val in taxas) {
   ggsave(filename,height = 6, width =20, units = 'in')
 }
 ####  Raw Reads
+taxas <- c('Phylum', 'Class', 'Order', 'Family', 'Genus', 'Species')
 for (val in taxas) {
   taxa_level = sym(val)
   top_taxa <- plate_merged %>%
@@ -1048,24 +1049,24 @@ ggsave(filename,height = 6, width =6, units = 'in')
 
 
 
-  # Total Reads by Species?
-  group_by(Kingdom, Phylum, Class, Order, Family, Genus, 
-           Species) %>%
-  mutate(Total_sp = sum(reads)) %>%
-  mutate(mean_sp = mean(per_tot)) %>%
-  ungroup() %>%
-  filter(Genus == 'Stenobrachius') %>%
-  ggplot(aes(x=PlateID, y=per_tot, group=PlateID)) +
-  geom_boxplot() +
-  geom_jitter()
-  #geom_point() +
-  #geom_smooth()
-
-p1
-  
-  distinct(Kingdom, Phylum, Class, Order, Family, Genus, 
-           Species,PlateID,Total_sp, Total_plate, .keep_all = FALSE) 
-  filter(Total >500) %>%
+#   # Total Reads by Species?
+#   group_by(Kingdom, Phylum, Class, Order, Family, Genus, 
+#            Species) %>%
+#   mutate(Total_sp = sum(reads)) %>%
+#   mutate(mean_sp = mean(per_tot)) %>%
+#   ungroup() %>%
+#   filter(Genus == 'Stenobrachius') %>%
+#   ggplot(aes(x=PlateID, y=per_tot, group=PlateID)) +
+#   geom_boxplot() +
+#   geom_jitter()
+#   #geom_point() +
+#   #geom_smooth()
+# 
+# p1
+#   
+#   distinct(Kingdom, Phylum, Class, Order, Family, Genus, 
+#            Species,PlateID,Total_sp, Total_plate, .keep_all = FALSE) 
+#   filter(Total >500) %>%
 
 
 # Proportion Per Time -------------

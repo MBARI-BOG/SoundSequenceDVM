@@ -86,8 +86,7 @@ species_label <- tax.c %>%
 
 
 # Import species ecological categories that have been manually determined
-
-filepath = "data/metadata/CN19S_Taxa_Categories.csv"
+filepath = "data/metadata/Ecological_categories_041326.csv"
 # species designations tibble:
 sp_desig <- read_csv(filepath)
 

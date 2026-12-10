@@ -1,0 +1,104 @@
+﻿Domain,Kingdom,Phylum,Class,Order,Family,Genus,Species,total_reads,ASV_count,Common_name,Ecological_Category
+Eukaryota,Metazoa,Chordata,Actinopteri,Alepocephaliformes,Platytroctidae,Holtbyrnia,Holtbyrnia latifrons,7361,1,Streaklight tubeshoulder,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Alepocephaliformes,Platytroctidae,Sagamichthys,Sagamichthys abei,15304,3,Shining tubeshoulder,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_,26340,7,marine smelts,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,Leuroglossus schmidti,73,3,Northern smoothtongue,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit,808790,31,deep-sea smelts,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,s_,70,4,deep-sea smelts,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis,374033,15,Eared blacksmelt,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,s_,27,4,deep-sea smelts,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Pseudobathylagus,Pseudobathylagus milleri,15013,2,Stout blacksmelt,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,g_,s_,9,2,deep-sea smelts,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,no_hit,no_hit,195,2,deep-sea smelts,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Aulopiformes,Paralepididae,Arctozenus,Arctozenus risso,182,2,Spotted barracudina,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Beloniformes,Belonidae,Cololabis,Cololabis saira,3552,2,Pacific saury,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Beryciformes,Melamphaidae,Scopelogadus,Scopelogadus bispinosus,14915,2,Twospine bigscale,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Seriola,Seriola lalandi,106,3,Yellowtail amberjack,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Seriola,s_,1,1,amberjacks,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Trachurus,Trachurus symmetricus,22608,4,Pacific jack mackerel,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Coryphaenidae,Coryphaena,Coryphaena hippurus,3,1,mahi mahi,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops melanostictus,76379,5,Japanese pilchard (sardine),epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops sagax,23287,2,Pacific Sardine,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,no_hit,1234,4,sardine,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,no_hit,no_hit,10,1,sardine,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax,6288256,88,Northern anchovy,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_,559,14,anchovy,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_,338,11,anchovy,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Macrouridae,Malacocephalus,Malacocephalus nipponensis,104,1,rattail,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Macrouridae,no_hit,no_hit,1386,1,rattails,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus,771900,20,North Pacific hake,cosmopolitan
+Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,no_hit,2420,2,merluccid hakes,cosmopolitan
+Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,g_,s_,33,2,merluccid hakes,cosmopolitan
+Eukaryota,Metazoa,Chordata,Actinopteri,Gobiiformes,Gobiidae,Rhinogobiops,Rhinogobiops nicholsii,3,1,blackeye goby,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Lampriformes,Lampridae,Lampris,no_hit,24998,1,moonfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Lampriformes,Trachipteridae,Trachipterus,no_hit,108934,2,ribbonfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Lutjaniformes,Haemulidae,g_,s_,4,1,grunts,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta,1130807,17,California headlightfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,s_,289,4,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis,14189,12,Slender laternfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Nannobrachium,no_hit,5976,2,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Protomyctophum,Protomyctophum crockeri,3719,2,California flashlightfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus,859033,34,Northern lampfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit,83154,13,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,s_,9,1,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Symbolophorus,Symbolophorus californiensis,5074,1,Bigfin lanternfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Tarletonbeania,Tarletonbeania crenularis,4070,4,Blue lanternfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Triphoturus,Triphoturus mexicanus,373,1,Mexican lampfish,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Triphoturus,s_,23,1,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_,237,10,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,no_hit,no_hit,63,1,lanternfishes,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Neoscopelidae,Scopelengys,Scopelengys tristis,6273,1,Pacific blackchin,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Anoplopomatidae,Anoplopoma,Anoplopoma fimbria,2,1,Sablefish,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Hexagrammidae,Ophiodon,Ophiodon elongatus,12,2,Lingcod,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Liparidae,Nectoliparis,Nectoliparis pelagicus,2968,1,Tadpole snailfish,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit,212907,51,rockfish,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastolobus,no_hit,2328,1,thornyheads,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,g_,s_,3,1,rockfish,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Serranidae,Paranthias,Paranthias colonus,1,1,Pacific creole-fish,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Stichaeidae,no_hit,no_hit,1,1,pricklebacks,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Zoarcidae,Lycodes,Lycodes cortezianus,121,1,Bigfin eelpout,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Zoarcidae,Melanostigma,Melanostigma pammelas,79,1,Midwater eelpout,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus,44022,9,Pacific sanddab,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys stigmaeus,2707,3,Speckeled sanddab,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cynoglossidae,Symphurus,Symphurus atricaudus,72,1,California tonguefish,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Paralichthyidae,Paralichthys,Paralichthys californicus,2,1,California flounder,nearshore bottom
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,Lyopsetta,Lyopsetta exilis,8928,1,Slender sole,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,Pleuronichthys,Pleuronichthys verticalis,2,1,Hornyhead turbot,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,g_,s_,6,1,righteye flounders,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,no_hit,no_hit,110532,3,righteye flounders,benthopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus kisutch,8,1,Coho salmon,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus mykiss,3239,2,Rainbow trout,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus tshawytscha,26368,1,Chinook salmon,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Centrolophidae,Icichthys,Icichthys lockingtoni,88656,3,Medusafish,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Scomber,no_hit,54359,3,true mackerels,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Scomberomorus,no_hit,1583,1,Spanish mackerels,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Thunnus,Thunnus alalunga,11,2,Albacore,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Stromateidae,Peprilus,no_hit,16,1,butterfishes,nearshore surface
+Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Gonostomatidae,Cyclothone,Cyclothone acclinidens,53249,2,Benttooth bristlemouth,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Gonostomatidae,Cyclothone,Cyclothone signata,899,2,Showy bristlemouth,mesopelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Stomiidae,Chauliodus,Chauliodus macouni,214,1,Pacific viperfish,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Stomiidae,Idiacanthus,Idiacanthus antrostomus,6,1,Pacific blackdragon,bathypelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,Tetraodontiformes,Molidae,Mola,Mola mola,41999,1,Ocean sunfish,epipelagic
+Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Moronidae,Morone,Morone saxatilis,946,1,Striped bass,Atlantic species
+Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Sciaenidae,Genyonemus,Genyonemus lineatus,12257,5,White croaker,nearshore bottom
+Eukaryota,Metazoa,Chordata,Aves,Procellariiformes,Procellariidae,no_hit,no_hit,28,1,Shearwaters and Petrels,Exclude
+Eukaryota,Metazoa,Chordata,Chondrichthyes,Carcharhiniformes,Scyliorhinidae,Apristurus,Apristurus brunneus,270,1,Brown catshark,benthopelagic
+Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei,49172,8,Spotted ratfish,benthopelagic
+Eukaryota,Metazoa,Chordata,Chondrichthyes,Lamniformes,Alopiidae,Alopias,Alopias vulpinus,12,1,Common thresher,epipelagic
+Eukaryota,Metazoa,Chordata,Chondrichthyes,Squaliformes,Squalidae,Squalus,no_hit,2002,4,dogfish sharks,benthopelagic
+Eukaryota,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,Zalophus,no_hit,504,2,sea lions,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,Mirounga,Mirounga angustirostris,292,1,Northern elephant seal,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,Balaenoptera acutorostrata,135,2,Common minke whale,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,Balaenoptera musculus,614,1,Blue whale,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,s_,329,1,rorquals,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Megaptera,Megaptera novaeangliae,18037,5,Humpback whale,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,g_,s_,11,1,rorquals,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,Grampus,Grampus griseus,1167,1,Risso's dolphin,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,Orcinus,Orcinus orca,163,1,Orca,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,g_,s_,84,2,oceanic dolphins,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,no_hit,no_hit,25070,4,oceanic dolphins,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Physeteridae,Physeter,Physeter catodon,12,1,Sperm whale,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Ziphiidae,Berardius,Berardius bairdii,2109,1,Baird's beaked whale,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Ziphiidae,Ziphius,Ziphius cavirostris,25680,2,Cuvier's beaked whale,Exclude
+Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,no_hit,g_,s_,6,1,cetaceans,Exclude
+Eukaryota,Metazoa,Chordata,Myxini,Myxiniformes,Myxinidae,Eptatretus,no_hit,8,1,hagfish,benthopelagic

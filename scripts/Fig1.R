@@ -83,7 +83,8 @@ species_label <- tax.c %>%
 
 # Import species ecological categories that have been manually determined
 
-filepath = "data/metadata/CN19S_Taxa_Categories.csv"
+filepath = "data/metadata/Ecological_categories_041326.csv"
+
 # species designations tibble:
 sp_desig <- read_csv(filepath)
 
@@ -123,7 +124,7 @@ cats <- c("epipelagic","mesopelagic", "benthopelagic","cosmopolitan")
 
 # Group data by Ecological Category --------------------------------------------
 
-tax_levels = c('Kingdom', 'Phylum', 'Class', 'Order', 'Family', 'Genus', 'Species')
+tax_levels = c('Domain','Kingdom', 'Phylum', 'Class', 'Order', 'Family', 'Genus', 'Species')
 
 Ecol_data <- tax.c %>% full_join(sp_desig, by=tax_levels) %>%
   left_join(potu.c) %>%

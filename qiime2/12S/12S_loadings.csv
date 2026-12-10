@@ -1,0 +1,500 @@
+,PC1,PC2,PC3,Domain,Kingdom,Phylum,Class,Order,Family,Genus,Species
+ASV_1,0.3512484017414508,-0.32169862806370386,0.3677548707902507,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_2,-0.3633125347539657,-0.45848803628423374,-0.05898283567247064,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_5,-0.036234211893007524,-0.04433153993113293,0.16483167108860292,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_6,-0.2635272049124245,0.19807465697842824,0.6350168099818864,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_7,-0.2757260970786809,-0.49679439034503925,-0.10517121092960298,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_8,0.12180952004067493,0.04990533898830016,-0.022215921848648474,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops melanostictus
+ASV_9,-0.07005967729780763,0.03930407342496729,0.0014073558392717167,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_10,-0.05923249688097284,0.050124634619175025,-0.047153731786721165,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_14,-0.0003468774889141526,-0.021374186846978952,-0.07715750010185707,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops sagax
+ASV_16,-0.02979688775904076,0.011405162272681462,-0.03086257089725259,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Trachurus,Trachurus symmetricus
+ASV_17,-0.02299616356884274,-0.07288901128374979,0.025212830806814693,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_18,-0.0010310009274733878,-0.007458465614908569,0.0045917342301018,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Centrolophidae,Icichthys,Icichthys lockingtoni
+ASV_23,-0.15279179686656438,0.15024782572672193,0.353434997843867,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_24,0.0005940340388951945,0.02800439211020076,-0.044692446322982415,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops melanostictus
+ASV_26,0.14727385706299356,0.000713235399677892,-0.059328928123147655,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_29,-0.026213182340573987,-0.0569395400775522,-0.011811832751762142,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,no_hit,no_hit
+ASV_30,0.0009345189835045423,0.023605287626272786,-0.021299248420950833,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_31,0.006931146816231068,0.007582592149190745,0.0065467046831171926,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Anoplopomatidae,Anoplopoma,Anoplopoma fimbria
+ASV_35,-0.012488912979143856,0.0446074508658501,-0.05192438952571212,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_36,-0.019493312850162127,0.010479275403463785,0.012648215509695493,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_39,0.04759617002159917,-0.00022879418851549214,-0.053824805617610536,Eukaryota,Metazoa,Chordata,Actinopteri,Tetraodontiformes,Molidae,Mola,Mola mola
+ASV_40,0.015096859241323432,-0.017806452149029803,0.010269878630951742,Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus tshawytscha
+ASV_41,0.09221783579874314,0.01582707741199801,-0.06184216261172055,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_42,0.007872911466992174,0.0015589211636026696,-0.020562058774281647,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,no_hit,no_hit
+ASV_45,0.158679238309141,-0.02516715341090449,-0.00793398611409534,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_46,-0.007175508460831967,-0.013431600106089691,-0.05808642990288021,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Scomber,no_hit
+ASV_47,0.0028023767427264156,0.047535516949862314,-0.02968974461763263,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Seriola,Seriola lalandi
+ASV_48,-0.007289117470922624,0.0034374094752903602,0.003260106900729235,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Paralichthyidae,Paralichthys,Paralichthys californicus
+ASV_51,-0.002444147222869222,-0.025765154644391837,-0.003408427146921909,Eukaryota,Metazoa,Chordata,Actinopteri,Beloniformes,Belonidae,Cololabis,Cololabis saira
+ASV_52,0.13499370417091167,-0.028672162916225843,0.011822421144184825,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_56,-0.0665944280914435,0.009927653359211688,0.10646643891160885,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_57,-0.007014459128739164,0.026716624307189938,-0.024303859729326104,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Stromateidae,Peprilus,no_hit
+ASV_59,-0.04381339736441916,0.001677708779328176,0.010830008463516427,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_60,0.02230348018733847,-0.04067506786506482,0.005117026290456339,Eukaryota,Metazoa,Chordata,Actinopteri,Lampriformes,Trachipteridae,Trachipterus,no_hit
+ASV_62,0.005174846929140355,-0.012509489745411714,0.04091563724178145,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_68,-0.003560487398720586,0.07430562055952658,-0.007098957908484591,Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Sciaenidae,Genyonemus,Genyonemus lineatus
+ASV_69,-0.006172430600029376,0.06726603200252364,-0.02461130498140415,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_71,-0.017910488688641788,0.009873543700187013,-0.03355116562372613,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,Lyopsetta,Lyopsetta exilis
+ASV_79,0.009450939464903748,0.009154559688724105,0.0007794884422031103,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastolobus,no_hit
+ASV_80,0.014637377382733045,0.062471870156390163,-0.01406247648976953,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Hexagrammidae,Ophiodon,Ophiodon elongatus
+ASV_84,0.1751845660163394,-0.02879078151097862,0.0040376081563049445,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_87,-0.034682310683931385,-0.014868346666653232,0.031064337356192663,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_89,0.008281416118015333,0.04984427074397885,0.0034081718854753434,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Pseudobathylagus,Pseudobathylagus milleri
+ASV_92,-0.04121524701951825,-0.00659726318760027,0.016296368648124178,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Macrouridae,no_hit,no_hit
+ASV_95,0.0023383561232024194,0.0011691121044751366,-0.004745181335262839,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys stigmaeus
+ASV_100,0.15398651486921913,-0.021273217693008894,0.01892568665486144,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_101,-0.09376040141672658,-0.014765387235030611,-0.040345972596575054,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_102,0.11068583892727367,-0.06686895483987938,0.008549117197264764,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_104,-0.02225375103088497,0.05225275059413191,-0.011847654775065296,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Thunnus,Thunnus alalunga
+ASV_105,0.0010696778652367987,-0.001830321362563954,0.007162068102787765,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Stichaeidae,no_hit,no_hit
+ASV_106,-0.05639494418842312,0.03454560161751674,-0.0028762414423642436,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys stigmaeus
+ASV_108,0.05855822658824745,0.042971927443783815,0.014241138524552858,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_109,0.05076647087524713,0.017762945956489407,-0.0764496769844767,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_110,0.0581406273940546,0.00467627656558598,-0.041901249236867284,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_113,0.005029340606638424,-0.007972152965220915,0.01834423002037477,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_116,-0.02318450524823301,0.03656623973873951,0.05850742537984467,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_121,0.0007814337131991966,0.035779926749837154,-0.05796267469396812,Eukaryota,Metazoa,Chordata,Actinopteri,Beryciformes,Melamphaidae,Scopelogadus,Scopelogadus bispinosus
+ASV_132,0.053392687918565024,-0.029964039969692748,0.04330224692751353,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_137,0.04115879644593955,0.0029922050110725374,0.0010779832925192068,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_147,0.0063472501498499185,0.045287547003732484,-0.007947440992105714,Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus kisutch
+ASV_148,-0.0017566414153444836,0.03853334123384948,-0.003747223261159557,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_151,0.08253901360855485,-0.02140118237609685,0.05013120099898547,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_153,-0.05141362960989257,0.0022590066839229036,0.0182968858233811,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_154,0.11350860691308888,-0.04177458349701941,0.03830368071626199,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_155,-0.006299692627603099,0.02916005210314479,0.00472193249899382,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,no_hit,no_hit
+ASV_166,0.026930944988585954,0.0023966583323311572,-0.015641970280991322,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_167,-0.05762394150576954,-0.008671701065641987,-0.011116360367260492,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Neoscopelidae,Scopelengys,Scopelengys tristis
+ASV_174,0.14097366557520266,-0.0835892532568273,0.020314371889207348,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_198,-0.03293422239331386,0.005680234626542054,0.027833269520695956,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Liparidae,Nectoliparis,Nectoliparis pelagicus
+ASV_200,0.015952477587271953,-0.036646337900319056,-0.004661837718004144,Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Gonostomatidae,Cyclothone,Cyclothone acclinidens
+ASV_205,-0.011228290766139185,0.0031207016073079544,0.004307640388528712,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_206,-0.001093969124006687,-0.011634622685314113,-0.03515681619320927,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Ziphiidae,Ziphius,Ziphius cavirostris
+ASV_209,0.08932367031632603,0.021390402081541738,-0.021913099925095388,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,no_hit,no_hit
+ASV_210,-0.007926177957097243,-0.01869531759516629,0.03514168606505668,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_226,0.005810631130601382,-0.026560634346786093,0.01562624237389339,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Macrouridae,Malacocephalus,Malacocephalus nipponensis
+ASV_248,0.016187830073775868,0.007704370278144934,-0.019050531536931606,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_252,-0.019653681771220143,0.0015695387041727276,-0.004058646459595695,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Megaptera,Megaptera novaeangliae
+ASV_258,0.017357099317972347,-0.008990898785781954,0.025340928281688067,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_266,0.006436984627406057,-0.0071077898146002265,-0.029645958619289654,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_271,0.003966766088778005,-0.022245429549203784,0.0137520935616345,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Zoarcidae,Melanostigma,Melanostigma pammelas
+ASV_272,0.15183681152477504,-0.06043451287660335,0.004286661579801954,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_276,-0.007391833027343433,-0.006014319037898736,0.00629608497908616,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Nannobrachium,no_hit
+ASV_287,0.05903411896238279,-0.02967157695868365,0.04472008664719497,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_296,0.005003695342308166,0.015207542450888904,0.0038557403538030666,Eukaryota,Metazoa,Chordata,Actinopteri,Lutjaniformes,Haemulidae,g_,s_
+ASV_297,-0.0034675405884913297,-0.010045442571855022,-0.002141959954871003,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_300,-0.0032483962423842452,-0.0054557053191819915,0.0059714424863175145,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Thunnus,Thunnus alalunga
+ASV_301,0.009799696576931768,0.006715812052560199,-0.005470347896407607,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_308,-0.004068413651290705,0.053959711388710904,-0.0004228447233369268,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_324,0.018454459851785746,-0.010936577093045867,0.011402990620204594,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_328,0.000261943800886023,0.02423462895425955,-0.0069599542486115445,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Megaptera,Megaptera novaeangliae
+ASV_332,0.014944725495436562,-0.011996687279037912,0.03046185197852797,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_334,0.09533728752159756,-0.014785711089000241,-0.005520306616145863,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_337,0.007912386815917691,0.0029308253307630504,-0.00905506128043355,Eukaryota,Metazoa,Chordata,Actinopteri,Lampriformes,Lampridae,Lampris,no_hit
+ASV_338,0.0016403881994489636,-0.014816637873350455,-0.05752303887873942,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_343,-0.030298163447810913,-0.06187976517411882,0.010240970352383324,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_355,0.018089746200532407,0.03410134580054152,-0.014771704836420428,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_356,-0.0051609626671319676,0.005154342527618743,-0.030684068896424953,Eukaryota,Metazoa,Chordata,Actinopteri,Alepocephaliformes,Platytroctidae,Sagamichthys,Sagamichthys abei
+ASV_365,0.09754233469588618,-0.043653220519735775,0.013227315663134214,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_379,0.054112396590949116,-0.042568695807678636,-0.028051546167774,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_382,0.020623508779751762,-0.02291963911608369,0.023472707729471305,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,Balaenoptera musculus
+ASV_385,0.024949156572504037,-0.003971550704890855,-0.06743853006723677,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_387,-0.01774181390452777,0.08264778655063877,-0.04436311375290674,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_390,0.004981170423615162,-0.011228100803726873,0.0217982224036154,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cynoglossidae,Symphurus,Symphurus atricaudus
+ASV_394,-0.00783923955994661,0.022541856157241975,-0.020098887453748434,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_395,-0.0003575436583349464,0.0207586298171795,-0.013625244826277963,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops sagax
+ASV_402,0.005635204154777637,-0.013814404587107094,0.013269568454931572,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_404,-0.00857103321785051,0.03852928087168346,-0.055173063600477884,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_419,-0.013131635944939012,0.028851862662373877,0.014664607216206828,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_425,0.04111279552453834,-0.006618801722625943,-0.006524499037559207,Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Moronidae,Morone,Morone saxatilis
+ASV_426,0.12345378798038716,-0.052610823813588295,-0.007116732374655901,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_429,-0.005273529494704697,0.016032224401968453,-0.04858290062164276,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_438,0.0025168559022482324,-0.016699124669284346,0.012572717544310094,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_453,-0.001731636033336992,-0.0513865912266526,0.0025711977131176443,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Centrolophidae,Icichthys,Icichthys lockingtoni
+ASV_458,-0.012026965335422551,-0.0021075232914839408,0.010723239890983824,Eukaryota,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,Zalophus,no_hit
+ASV_461,-0.033938712047479974,0.080688435284765,-0.01497432508293529,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_467,-0.012054737575633379,0.03362442734605327,-0.021934891502171622,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_468,0.0037110999456298394,-0.015808646053248224,0.011137629399850833,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_483,-0.026888294195921102,-0.04322269096433026,-0.0021307580316156744,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_496,0.028733996506500645,0.018120502133740966,-0.014622950958176064,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_503,-0.03933066331591835,-0.013719500290269712,-0.025350073512558934,Eukaryota,Metazoa,Chordata,Actinopteri,Alepocephaliformes,Platytroctidae,Holtbyrnia,Holtbyrnia latifrons
+ASV_506,0.17346014228043144,-0.02424988135622108,0.012228097268395282,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_511,-0.008320574391000795,-0.0069967372551903335,-0.0010753830353484645,Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Stomiidae,Idiacanthus,Idiacanthus antrostomus
+ASV_515,-0.022548612696273132,0.042321237368839346,-0.03870051579907917,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_521,0.0027257014387160445,-0.015331350201231062,0.012713161521168827,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_523,-0.07688396430491214,0.01620247210544673,-0.03361652279141102,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_526,-0.011748032147231996,0.02499824448945223,-0.019391536231375954,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_535,0.07017483853683978,-0.06609922879632059,0.03357476380281083,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_538,0.011299615575007532,-0.005644534184167148,0.017191064493744742,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_541,-0.016171781724436986,-0.0145557726239095,0.012558837057731951,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_550,-0.04257609830265934,0.014597673593553252,-0.02932917785472854,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_551,-0.02140680387579726,0.018408930834143057,-0.017586078510159992,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_553,-0.00407338990152508,0.07010676042348947,-0.05918989991659953,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_602,-0.029474700160335068,0.049437245314429314,-0.06964984131163411,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_606,-0.04615634397069447,-0.040326865170198324,-0.02902978786457928,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_620,-0.007319505948397977,0.004100315479561709,-0.027121275194761055,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_635,0.00352126640811151,-0.011932815842996927,0.010465889146071133,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,Pleuronichthys,Pleuronichthys verticalis
+ASV_637,0.06833975796703283,-0.015164973755426522,-0.031226395762240483,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_639,-0.003945087600113108,0.003991681339870115,0.031112179880574648,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_644,0.008927774889990053,0.03156573194677125,-0.02831065388901514,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_647,-0.020705698029125977,0.004542409234325282,0.005547316100206949,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,no_hit
+ASV_662,0.014578812882806087,-0.01292024097887476,0.025110730251431953,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_675,-0.027400627188333058,-0.01661279543310745,-0.05115343434648746,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_676,0.011137784617341984,0.005099607066920076,-0.006684831439366889,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_699,0.0009288510031748027,-0.0025620702599133916,0.005954825936472034,Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Gonostomatidae,Cyclothone,Cyclothone acclinidens
+ASV_710,-0.000609646948063305,-0.024952777102868987,0.02265411482078763,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_728,-0.10623657381098331,0.03796621042139576,-0.03511096330660705,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_742,0.005926733017292764,0.06240970509061467,-0.051232128257969814,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_749,-0.014756273042573686,-0.034090254825881655,0.00025013345649625143,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_754,-0.01375861080268437,-0.0040747619645146605,0.04973353022831162,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Tarletonbeania,Tarletonbeania crenularis
+ASV_778,-0.01275629142811286,0.03710757594819586,0.014069861861203953,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Nannobrachium,no_hit
+ASV_785,-0.002681098596437562,0.030356374922948695,-0.011697041732250234,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,no_hit
+ASV_799,0.004718651496084153,-0.012482068464567966,0.009124388995037303,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys stigmaeus
+ASV_807,-0.022086817345288067,-0.03267489846122131,-0.0028706154536546403,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Protomyctophum,Protomyctophum crockeri
+ASV_816,-0.07929299342087903,0.06243149178642503,-0.03861567706880948,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_830,-0.002071114734264466,0.008325405694408162,0.00034302612704930984,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_838,-0.03842051751485273,0.015523419607855471,-0.0340073571368122,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_860,0.04448577732156676,-0.012521549161517265,0.011453023649200459,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,no_hit
+ASV_863,-0.04653101917253336,0.008886427902239362,-0.0030109640930323462,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_911,-0.01293169275899133,0.006265544704877912,-0.023638135482047937,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_918,0.028608400249137748,0.04070154829827215,-0.009307086622264397,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_934,0.004886434055939573,-0.012111531848338346,0.0042443958886915515,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_941,-0.01571993689092529,-0.0205859918158199,-0.004770205393573238,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_943,0.0029281350939269683,-0.0039233955069444045,-0.041333687290978596,Eukaryota,Metazoa,Chordata,Actinopteri,Alepocephaliformes,Platytroctidae,Sagamichthys,Sagamichthys abei
+ASV_948,-0.004452598269570098,-0.012231536344241359,-0.025195681170112245,Eukaryota,Metazoa,Chordata,Actinopteri,Gobiiformes,Gobiidae,Rhinogobiops,Rhinogobiops nicholsii
+ASV_950,0.00035615190066796417,0.010037213191196503,0.003960663916650566,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_952,0.0017881112426244928,0.005378500925228764,0.01847977914323588,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_953,-0.014789901347295444,0.07376160042277453,0.01704471193615012,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_971,0.05256577922187975,-0.013931574587995777,0.010563311550456912,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,no_hit,no_hit
+ASV_985,-0.010665412496088525,0.06329807284996347,-0.035290072232475066,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_991,-0.0032883674713216674,0.0001727785684552537,0.010560842070502025,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_997,-0.12364557153419185,-0.08849517966774763,-0.0690503243261054,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_1001,0.05339513779149747,-0.0035212062224051323,-0.035165594280134285,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1023,-0.006419968441077971,0.04680629899491024,-0.028668283106800353,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1040,0.12421656673604763,-0.06745197861515842,0.022446200494203664,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1049,0.016334646387789746,-0.006778765870217623,0.03761696426318229,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1065,-0.04113943482999167,0.003255494331572154,0.006800832962716659,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_1074,-0.07566737259709877,0.01660521339362582,-0.027996568138978137,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_1084,0.006008918462675606,-0.004117355618632203,-0.0055590072819341535,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Coryphaenidae,Coryphaena,Coryphaena hippurus
+ASV_1112,-0.05421785710384534,-0.03572354278597346,0.005154112104976486,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1133,0.004438284291947853,-0.004256505584682396,-0.014789299253707,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_1141,0.053073282383369356,-0.08362325224812625,0.09242748626620752,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1142,-0.0023177678555215465,0.021173054239220945,-0.05732439923076641,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1153,0.018809074981679164,0.0050867486505128765,0.009479920462532312,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,no_hit
+ASV_1158,-0.011809297641864398,0.016650860852115066,0.00023197182164990857,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Pseudobathylagus,Pseudobathylagus milleri
+ASV_1201,0.004494178212517376,-0.02666088270209412,-0.022876517772701218,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1206,0.023145697033787414,-0.027334778870401023,-0.0020453136339302724,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_1211,-0.044686707578319614,0.00985175093014302,0.037981280883867215,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_1213,-0.019839922533017793,0.034880618680396214,0.010549757762005483,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_1224,0.017043739839660746,-0.017060604458112312,-0.021833116329816386,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_1260,-0.029193253241146883,-0.0033158351071630398,-0.021691462182450178,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_1268,-0.02959764808749542,0.043345004609376486,-0.004735820836520959,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1272,-0.04913433884042176,0.030327865767779995,-0.02750959155710345,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1279,0.006114782496613564,0.0005149376301658358,-0.004291411055716356,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1302,-0.03367899049409705,0.035547422040709424,0.007221925205898482,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_1338,-0.011867044695161711,0.017127350481051667,0.027041637038090278,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Symbolophorus,Symbolophorus californiensis
+ASV_1358,0.024031074924512324,0.005960632086376463,-0.016961531552608225,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1366,-0.0006262735897404067,0.07463984368218797,-0.034223818721654455,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_1371,-0.01734959616282362,0.08566183867125249,-0.04628984900495593,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_1372,-0.013256663454768646,-0.04046250091095387,-0.0027460839900550838,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_1397,-0.054784837242032106,0.0410211671128637,0.018605281608786654,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1414,0.011584766104990186,-0.012673556133353973,-0.010124675891682226,Eukaryota,Metazoa,Chordata,Actinopteri,Lampriformes,Trachipteridae,Trachipterus,no_hit
+ASV_1427,-0.014590961993545393,0.03287312828501381,-0.021641577664298885,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1439,-0.020281046858600032,0.06909224147393293,-0.05947131727565111,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1466,-0.006966825767480603,0.013894108672776687,0.03744748709024554,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,Grampus,Grampus griseus
+ASV_1489,-0.04444934622318472,0.026887425115265186,0.029288799956353515,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_1511,-0.025281276203704864,-0.025131501265790637,0.015351005507435204,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_1532,-0.030253488322356244,-0.008999064038342611,-0.009008108660769985,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_1537,-0.06362418584768932,0.021197836510778802,-0.033616518122761174,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1558,0.019611307179524338,-0.010973619598949698,0.015201591328982305,Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Stomiidae,Chauliodus,Chauliodus macouni
+ASV_1610,-0.011030135775940334,-0.008310222521657716,-0.027487797193102074,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_1624,0.0018991892430772156,0.006262848312170518,-0.0637478891613425,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_1627,0.022072070408063853,0.021972283690166138,-0.011204787018914567,Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Sciaenidae,Genyonemus,Genyonemus lineatus
+ASV_1641,0.005444733028644506,0.006920394545752279,0.002892063005344106,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1644,-0.03581187011536924,0.023483550155186633,-0.050929015397113156,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_1686,-0.008689316445633102,0.004206010130658028,-0.02878287521210321,Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus mykiss
+ASV_1692,-0.031524032312004,-0.02744142625968263,0.029620697233802337,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1733,0.008494908679046075,0.019254934089939096,-0.07737610234387256,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1761,-0.033964239915020754,0.008636822004850712,0.02497424735611444,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Trachurus,Trachurus symmetricus
+ASV_1763,-0.01836553713280194,-0.005468987422920124,0.031739710167849614,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1765,0.014155409135341005,0.0033580412789925946,-0.046618591954156616,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1769,-0.009023600159573871,0.004731004429799027,-0.033382319723280485,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1776,-0.027929719234603873,-0.012856391998477816,0.03005003208369828,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1787,0.010137989281673613,-0.006351605762851299,-0.0030380133787815387,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Serranidae,Paranthias,Paranthias colonus
+ASV_1792,0.012417323569194911,-0.030453624231235737,-0.0005967918474717457,Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Sciaenidae,Genyonemus,Genyonemus lineatus
+ASV_1795,0.01514531955496992,-0.030552602683069124,0.008632691741491056,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Megaptera,Megaptera novaeangliae
+ASV_1799,0.003189539951404097,-0.015634750057925844,0.02076168423685336,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_1818,0.004641007918695311,-0.01834014800436773,0.0027550891471964083,Eukaryota,Metazoa,Chordata,Mammalia,Carnivora,Phocidae,Mirounga,Mirounga angustirostris
+ASV_1826,0.010002405793378577,-0.022161441960040627,-0.07420161732973063,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_1834,-0.0023297890821628205,-0.0015769052173775658,0.011695608676399166,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_1842,0.022836871613613745,0.014465410274594607,0.0005833324163635118,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops melanostictus
+ASV_1857,0.01998523482021035,0.01319864241148792,0.01284930144446204,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_1885,-0.030913017111500067,-0.010815239645474668,-0.003659432009546259,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_1886,0.0016164173345555167,0.023580497358578027,0.012431679136172373,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_1899,-0.002434722880504342,-0.018254686656977454,0.014896215091692212,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,no_hit,no_hit
+ASV_1929,-0.0033213004801379274,0.02389176168833902,-0.012441617091315832,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Tarletonbeania,Tarletonbeania crenularis
+ASV_1977,-0.009048610492596688,0.006907481596611813,0.03239805271502471,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_1978,-0.0437396578584075,-0.016793347105803314,0.021758875128603118,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_1986,-0.006827179528572119,-0.00152612128294016,0.01730659324827211,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,Orcinus,Orcinus orca
+ASV_1990,-0.0026925853340658136,-0.013503377264929638,-0.000900492736822235,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_1993,-0.007792892062790245,0.01424741451611824,-0.02755022942634371,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_1994,0.01857444964504737,-0.041079130345311334,-0.01809193261801631,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Ziphiidae,Berardius,Berardius bairdii
+ASV_1997,0.021377146239149228,-0.0056639628786812985,0.006804405303760887,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_2000,-0.024367013261842946,0.030087537715680776,-0.011973630610442456,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_2002,0.021060477149871578,-0.011094609652965553,0.0053827514405538485,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_2010,-0.03813248736015902,-0.007218569646035953,0.023385713616198983,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_2020,0.026230575761143446,-0.051954840431421165,0.02229825555865599,Eukaryota,Metazoa,Chordata,Chondrichthyes,Squaliformes,Squalidae,Squalus,no_hit
+ASV_2029,0.002585292435268936,-0.013750931259746036,-0.010713036925085913,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_2061,0.005847344746465104,-0.015755342767624497,0.010419835185284299,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_2084,-0.004654734328591487,-0.0027601969394907204,-0.005061534935568869,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_2096,0.01990928940962765,0.012278172622622822,0.00664119070658835,Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Sciaenidae,Genyonemus,Genyonemus lineatus
+ASV_2097,-0.017556393199834333,0.031083838974550602,0.03518587717356267,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_2099,-0.003309191483934703,-0.009146160145723373,0.006773403923895189,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Tarletonbeania,Tarletonbeania crenularis
+ASV_2128,0.003898285259675319,-0.020685587259735978,-0.016477829559254205,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_2162,0.011526413277029536,-0.00951294640141255,0.039020723392021985,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_2247,-0.0057970313868129135,0.03586677198229226,-0.024670588279326288,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_2261,-0.03843814374890934,0.007295703509867823,-0.009358138218065845,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_2270,-0.007719808354979757,-0.01699253679586044,-0.006524371780588196,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Scomberomorus,no_hit
+ASV_2274,-0.011216251930737785,0.010736267834970517,-0.015016409395675013,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_2308,0.013818568031930318,-0.019459009630942943,0.006038074000581353,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_2327,-0.007585229408839184,-0.006877111388513205,0.004860413277642351,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_2341,-0.009977990535371252,0.08929738809002113,-0.0336271431755758,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_2343,-0.016212991975803975,0.015858297524941434,-0.0840107013251524,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_2362,-0.02001376954644296,-0.014146403638095537,0.018194555165097253,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,no_hit,no_hit
+ASV_2394,0.012648721774545381,0.009963299017253794,-0.015860613224396275,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_2395,0.025172603082979472,0.031753496998413004,7.805256517579121e-05,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_2396,-0.002368542277327869,0.04891077842266633,-0.012341544314562976,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_2428,-0.03920942073450207,-0.0018363497226373143,0.02556869532155045,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_2429,0.031137795951918835,0.02667527732610892,-0.0038370410971332986,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_2455,0.0019686366328176847,0.013251113302225765,-0.021380283912084068,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_2472,-0.016545109357895233,-0.0035735642236618867,0.010431867004574257,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_2479,-0.022538478031278664,0.0032057782448386314,0.011429588902941918,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_2485,0.022167534776228928,-0.023995180070965818,0.031216060078969435,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_2579,0.00043619286875755587,0.004339541313035103,-0.022619219525877466,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_2596,0.006296722625076846,-0.0027678609686956623,-0.010672844402522912,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_2620,-0.009769984446566486,-0.008494725131664063,-0.0026416345005391417,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Tarletonbeania,Tarletonbeania crenularis
+ASV_2622,0.011202507911572925,-0.006601079294806484,-0.006203867783057258,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_2623,0.0004245224191852303,0.019095901377126395,-0.0049225093208630335,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,Leuroglossus schmidti
+ASV_2665,-0.009446907611239494,0.00993950335781116,-0.00017861266097953687,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_2706,-7.100640683797115e-06,-0.003957958934844349,0.006210118662659425,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Seriola,Seriola lalandi
+ASV_2717,-0.017211722070794647,-0.002471649803149045,0.006856878497307955,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_2792,0.0019044104161981803,-0.009046393781027819,-0.06351233157679456,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_2815,0.013660186104667103,-0.011984397575804839,0.030883802616205512,Eukaryota,Metazoa,Chordata,Chondrichthyes,Squaliformes,Squalidae,Squalus,no_hit
+ASV_2820,0.005150372572861055,-0.016165815251208273,0.004179777970838179,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_2890,0.011692483409931259,0.010907250162617427,-0.013654516758767195,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,s_
+ASV_2895,-0.014753436820010778,0.009996557281743958,-0.03625543280125168,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_2907,0.0009679600770917447,-0.01968187398690908,-0.0070471934917129,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_2922,0.01922203998855319,-0.013085736755768695,-0.03494977478517921,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_2924,-0.02966686165178112,-0.01717987696826011,0.022092750708372303,Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Gonostomatidae,Cyclothone,Cyclothone signata
+ASV_2987,-0.004972297754004148,0.011085532179416182,0.031136563125862663,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Ziphiidae,Ziphius,Ziphius cavirostris
+ASV_3018,0.031097880063433236,-0.018121548811754568,0.006630065543192502,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_3081,-0.006107050033207464,-0.010459340167681335,-0.0038722522168398044,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_3102,-0.002191583026403516,0.008439639112730594,-0.006843005088396152,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_3162,-0.011695471851348367,0.0007418664584825807,-0.0014619184280198086,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_3173,0.009784832005816623,-0.012383261099630258,0.0001020390629590827,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_3202,0.0007398519239479186,0.008201102355077016,-0.00819402122725343,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,s_
+ASV_3209,-0.02391968153674396,-0.01529413294964754,0.023148449628008484,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_3213,0.00323874327204858,-0.004221664308949103,0.01519609782728338,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_3282,0.010701502783806377,0.03221596482792465,-0.021451135036238606,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_3393,0.01104979289656131,0.01337771615834383,-0.010901709199936688,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_3396,4.219890384158584e-05,-0.021381451528085713,0.018229040513031092,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,no_hit,no_hit
+ASV_3443,0.01267384355398595,-0.024239462192872818,0.014848271096711975,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,no_hit,no_hit
+ASV_3513,-0.008198385205007607,-0.0282742792523526,-0.020756951140902032,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_3524,-0.006215524966756198,0.04358109003475067,-0.005476363916151253,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_3546,-0.006497242636642711,-0.0014916778665389043,-0.004132382212073554,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_3554,-0.023947777390761673,0.012844821510162825,0.004112963418420528,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_3582,-0.0029343108715323366,0.009488921624811417,-0.005899497585556901,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_3620,-0.0011621720011290586,-0.020367624129680687,0.00976847936515559,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_3655,-0.010022079760972082,0.029050494497719924,-0.022298855836621403,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_3692,-0.015706349784422494,-0.01937594705561046,0.012318773764415801,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_3726,0.0066569624784964705,-0.016845142442604575,0.02685472773669944,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,no_hit
+ASV_3760,-0.019408631758150316,-0.01871121797366858,-0.002153980328380779,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_3841,-0.005537466564173019,-0.015968609940337993,0.01189020800034176,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_3848,-0.011977488055213113,0.001069667239572675,-0.014012025187265298,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_3890,0.013338520798655782,-0.016199387024437444,-0.001610307645608928,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_3920,-0.00741827613496334,-0.0006925789506814527,0.009977160895749732,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_3922,-0.03199920380209539,0.0010479931762889725,0.009175101057423375,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_3938,0.008787123656130408,0.00014421383103168847,-0.01067616703836552,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_3939,0.006530843112195373,-0.008066758153589438,0.016102749607442582,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Triphoturus,Triphoturus mexicanus
+ASV_3947,-0.00638950713245539,-0.01318898131579801,0.029528562243418918,Eukaryota,Metazoa,Chordata,Chondrichthyes,Carcharhiniformes,Scyliorhinidae,Apristurus,Apristurus brunneus
+ASV_3949,0.04558721083094361,0.04701620679645396,-0.021322940779520436,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,s_
+ASV_4032,-0.01705673085800818,0.01643939536752778,0.001767397613334449,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_4079,0.00010618998449548924,-0.0202212630921073,0.009071952812020717,Eukaryota,Metazoa,Chordata,Chondrichthyes,Squaliformes,Squalidae,Squalus,no_hit
+ASV_4088,-0.004137399064608659,-0.007993341217323592,0.007666191614248111,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_4104,-0.007755080959931915,-0.00549404123496227,0.0011357588814434954,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_4121,0.0016566973803784964,-0.015524909146963499,-0.0051048152778647386,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_4136,-0.009933459450770237,0.02862332945401337,-0.04037002635269375,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_4182,0.030896816330251174,0.05520749769785037,-0.008709596121642457,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_4222,0.012040529723551413,-0.01002556625640334,0.0005538051642790269,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Megaptera,Megaptera novaeangliae
+ASV_4223,0.004344241305909362,-0.01291342480166137,0.013238257505892633,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Triphoturus,s_
+ASV_4277,-0.004137399064608659,-0.007993341217323592,0.007666191614248111,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_4328,-0.011195000882590518,-0.00963039857065655,0.0065785600914520905,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Scomber,no_hit
+ASV_4417,0.01632007008138717,-0.016913754192189583,0.013728311826836584,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,s_
+ASV_4453,-0.04342776039482913,0.03208455712812375,-0.04659238331396551,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_4457,0.014225922017947963,0.011001157913466463,-0.01077272476111805,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,s_
+ASV_4469,-0.03067340049080627,-0.0019751610994447532,0.00577320729243003,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_4576,-0.0012433367454609142,-0.0231501706332994,0.028461229046662484,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Trachurus,Trachurus symmetricus
+ASV_4582,0.008373687404374055,-0.0066322673946895,0.010466292180706358,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_4592,-0.007904226604730773,0.02076684607966991,-0.020233170859616564,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_4597,0.003316043799507093,-0.021176470160280195,0.006872410254360503,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_4638,0.022507714282519842,-0.008130107359078969,0.002755600153577958,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Megaptera,Megaptera novaeangliae
+ASV_4639,0.0009782351261454195,-0.00758905127366904,-0.004904516746631321,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_4647,-0.003737543044320394,0.008726657860235727,0.010402811266207944,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Hexagrammidae,Ophiodon,Ophiodon elongatus
+ASV_4664,-0.02574224663808311,0.003399025871470872,0.0077351334841171005,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops melanostictus
+ASV_4693,0.007813702390788406,-0.002651148509658708,0.011350986050548115,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_4717,-0.0034568349687296458,-0.01147714370853446,0.00876805228439902,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_4763,0.0033774490406719075,-0.020826721828774018,0.00700704214033056,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_4779,0.0020372384856772417,-0.00031155053323407474,-0.0042769127851751635,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_4781,0.0027681810018754254,-0.021763925279788387,0.006375501867096921,Eukaryota,Metazoa,Chordata,Actinopteri,Salmoniformes,Salmonidae,Oncorhynchus,Oncorhynchus mykiss
+ASV_4796,-0.008551685250172882,-0.031785216270441105,0.007195809679488438,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_4872,-0.0056711822126608216,-0.02192644472285681,0.012997986534394212,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_4876,-0.010096462884684519,-0.017208540307931324,0.006910573382571693,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_4894,-0.002655075660305773,-0.008588694223791828,0.000707807637661781,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_4979,-0.005251667762440051,0.07768363553570717,-0.018931764430671755,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5024,0.012109004262403144,0.02279042316918517,-0.011758433257510786,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_5035,-0.014984129483794075,0.08831445993509954,-0.04008802710011215,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_5064,0.015044940295300619,-0.017450033098032742,0.017080197843641103,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5068,-0.000419020443176988,-0.019925650633230523,0.020070489538955717,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_5140,0.015886197330634344,-0.019879675768871174,0.019458430135077427,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5191,0.0174726890706665,0.021855405943115466,0.006959395499459698,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_5203,0.0007481773065305254,-0.01170081147125498,0.008764826285410759,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_5248,0.006897953274335589,-0.02254477453769626,0.008450916426037743,Eukaryota,Metazoa,Chordata,Actinopteri,Aulopiformes,Paralepididae,Arctozenus,Arctozenus risso
+ASV_5259,0.017545521488206074,-0.000737071835718511,0.01005499909900258,Eukaryota,Metazoa,Chordata,Actinopteri,Beryciformes,Melamphaidae,Scopelogadus,Scopelogadus bispinosus
+ASV_5293,-0.009796121191887561,-0.010690676381638328,0.009212527163382084,Eukaryota,Metazoa,Chordata,Aves,Procellariiformes,Procellariidae,no_hit,no_hit
+ASV_5351,0.006088098614694824,-0.011189750229569403,0.023475211735809246,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_5363,0.009842696553204593,-0.011197167383172018,0.005252046338518249,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5388,-0.028066056442453084,0.00877478070749402,-0.03206105181793206,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5413,-0.004523647381087459,-0.001565941744643391,0.01639499830225845,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_5415,-0.00471518806203087,0.0021701384444836897,0.012226564577012555,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Seriola,Seriola lalandi
+ASV_5439,-0.005094843576519013,0.04462217172165728,-0.011442752100118808,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5494,0.010018123526849361,-0.011911248766087146,0.00872026116296134,Eukaryota,Metazoa,Chordata,Actinopteri,Alepocephaliformes,Platytroctidae,Sagamichthys,Sagamichthys abei
+ASV_5503,0.002318183303998142,-0.024898982211885752,0.01946183235344893,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Scombridae,Scomber,no_hit
+ASV_5532,-0.0029098512305971483,-0.006187734153511209,0.015245074650864247,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_5538,0.004533158073811919,-0.012625513794179321,0.009900010060820077,Eukaryota,Metazoa,Chordata,Chondrichthyes,Lamniformes,Alopiidae,Alopias,Alopias vulpinus
+ASV_5558,-0.0007118381838145362,-0.016870032895928314,0.02321821235702926,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_5593,0.008527742963719963,-0.01280704221567069,0.01884345893317111,Eukaryota,Metazoa,Chordata,Chondrichthyes,Chimaeriformes,Chimaeridae,Hydrolagus,Hydrolagus colliei
+ASV_5599,0.019415053373968594,-0.010039238186556913,0.0017696404326667712,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,no_hit,no_hit
+ASV_5613,-0.0028471374683944613,0.012497605123279175,-0.026511025767880052,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_5648,0.010442017470561454,0.010126345829893106,-0.010193860274478394,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,Leuroglossus schmidti
+ASV_5652,0.007734400781035621,-0.003688482958565279,0.008877826215672934,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5750,0.00044217871153948217,-0.01920428637351769,0.009711467418562042,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Protomyctophum,Protomyctophum crockeri
+ASV_5773,0.002422471524308103,-0.010534459853690885,0.0018214438795917318,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_5786,0.001980810866277435,-0.02264831102361855,-0.004288680952482925,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Trachurus,Trachurus symmetricus
+ASV_5842,-0.009087618660898647,0.04859597237319872,-0.055856395917517475,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5862,-0.002024581771834887,-0.0008526833164520268,0.0052439767799516155,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_5917,-0.01606357653143906,0.004180370023249918,0.003530047935649147,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_5918,0.000612849045079355,-0.018507988089363228,0.018098492356404334,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_5927,0.005104912352190457,-0.024603179211632065,0.003532646574131359,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Zoarcidae,Lycodes,Lycodes cortezianus
+ASV_5936,0.003818787822574149,-0.018312970564692964,0.007974683850257824,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Argentinidae,g_,s_
+ASV_5984,0.008693734254392807,-0.01471979036731993,0.0206246072163159,Eukaryota,Metazoa,Chordata,Actinopteri,Stomiiformes,Gonostomatidae,Cyclothone,Cyclothone signata
+ASV_5994,-0.006642500375067347,-0.008001538497704973,0.00918033842039866,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_6072,0.006807233848770936,-0.02381504162105942,0.012081631205171818,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_6079,-0.01883191417451116,0.0614710196420505,-0.042470197482001176,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_6090,-0.007005288748232685,-0.0034800126026744357,0.010156048682204821,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_6105,-0.0571042379962293,0.02210901985451795,-0.015341401227562362,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_6115,0.00986800178730057,-0.013119334941040846,0.015765524087983488,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_6143,0.010940378359557131,-0.01578849244416633,-0.011578357044473133,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_6146,0.006323539908181913,-0.014027244620977878,0.01205383018729835,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,Balaenoptera acutorostrata
+ASV_6224,-0.02449627273909468,0.0786771259679882,-0.05948656586737324,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_6273,-0.004896852726290809,0.01794652009604804,-0.003777368116920491,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_6288,-0.0037034470075372173,-0.02160012434556729,0.011912339320407412,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_6291,0.0007315573708775238,0.009164333632692458,-0.0005193004377129842,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_6317,-0.017532976828945994,0.047927724790578614,-0.05249849722825835,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_6349,-0.002285605982586075,-0.019007887083328425,0.009027852590394455,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_6383,0.002921345756164485,-0.010598624582304862,0.02838629299093963,Eukaryota,Metazoa,Chordata,Actinopteri,Scombriformes,Centrolophidae,Icichthys,Icichthys lockingtoni
+ASV_6467,0.010346384256156221,-0.02001566060910997,0.011223867699233406,Eukaryota,Metazoa,Chordata,Chondrichthyes,Squaliformes,Squalidae,Squalus,no_hit
+ASV_6526,0.0021721849053311045,-0.012749202172835095,0.01648975750535593,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_6528,-0.01863965747851193,0.011501538838318821,-0.010968129213665943,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,no_hit
+ASV_6660,0.005078700532403774,-0.012310889824414813,0.011205520810456433,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,g_,s_
+ASV_6678,0.0005723134516150808,-0.015912446092129173,0.020160310082963043,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_6708,0.014532606649302632,0.0005091105103756398,0.008689575426267112,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_6718,0.010376051014302692,-0.012562959442729428,0.01661270802102743,Eukaryota,Metazoa,Chordata,Actinopteri,unknown,Sciaenidae,Genyonemus,Genyonemus lineatus
+ASV_6735,0.008246927402269935,0.013246499036201977,-0.04005491821631186,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_6800,-0.001699662981817298,0.04984765866008264,0.0032486953696758496,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Clupeidae,Sardinops,Sardinops melanostictus
+ASV_6933,0.004933600367011647,-0.005131776095719044,-0.017706950251390678,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_6952,-0.0063807443342265005,-0.013328288823428144,0.012588030098999,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_6973,0.008009954832397248,-0.021657350515591867,0.010209633159844841,Eukaryota,Metazoa,Chordata,Actinopteri,Beloniformes,Belonidae,Cololabis,Cololabis saira
+ASV_6975,0.00836997073402389,-0.013014819438639143,0.014096266266296599,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_7012,0.0026726002356962067,-0.015763475411108716,0.009375045707016066,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_7030,0.006931516608822769,-0.011961609405484755,0.006234245957886593,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,g_,s_
+ASV_7068,0.009620303075905138,-0.015428818056074193,0.011440456723823319,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_7118,-0.0015546200248851218,-0.009546128029811245,0.023928057421374122,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_7126,-0.11117845635811922,0.042992650874158767,-0.039032155466032385,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_7149,0.016836232324645383,0.00724663209575869,-0.034109886742462146,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_7163,-0.016242430466128756,0.031018496864227366,-0.017482093241458545,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_7182,0.0022759423609521622,-0.01683886585813611,0.00987795936270768,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_7293,0.006175292459114989,-0.01204866833130315,0.00845447592543079,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,Balaenoptera,Balaenoptera acutorostrata
+ASV_7324,0.009654594138089686,-0.009897567606823456,-0.04980945829200207,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_7332,0.006474508610451691,-0.012156015129399471,0.010245268095587855,Eukaryota,Metazoa,Chordata,Mammalia,Carnivora,Otariidae,Zalophus,no_hit
+ASV_7401,-0.0004640122082384502,-0.008841060825925819,0.008977414387526712,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_7459,-0.1058900908243073,0.0166806056689758,-0.057939043469325914,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_7521,0.01069297019777936,-0.0008069189274940243,-0.0007693142910868665,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_7601,0.00828583985449186,-0.004676997796446275,0.009319242497243793,Eukaryota,Metazoa,Chordata,Actinopteri,Carangiformes,Carangidae,Seriola,s_
+ASV_7681,-0.002339978105026884,-0.014215735639524423,0.01815216221405518,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,Stenobrachius leucopsarus
+ASV_7723,0.019453327843315493,0.025642045362103762,-0.005480822162684722,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_7996,0.003954501701301617,-0.009213752732330995,0.0171347884339838,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_8099,0.004836865785390923,-0.011091207653821138,0.010073015267889576,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,s_
+ASV_8346,-0.015546594403862185,0.014204616833848561,-0.0205976987405994,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_8477,0.0019454595430357972,-0.0017993020105550176,0.00541034812341062,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,no_hit,no_hit
+ASV_8591,0.025391135076812395,0.09638716618170946,0.001563302069866406,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,s_
+ASV_8739,0.03102385003437066,0.06917036963549986,-0.00019903184548678655,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,s_
+ASV_8910,0.009464511246762373,-0.014306097222074998,0.010892511237184375,Eukaryota,Metazoa,Chordata,Actinopteri,Aulopiformes,Paralepididae,Arctozenus,Arctozenus risso
+ASV_9119,0.03701764965692856,0.058090141089484126,-0.005400102431743281,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,g_,s_
+ASV_9210,-0.009646216473363736,-0.009594940298429373,-0.0008323502369183859,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,g_,s_
+ASV_9216,0.012992154121234395,0.005390167691598793,-0.0009514754244631411,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,no_hit
+ASV_9260,0.0054828810235172535,0.008511088211377252,-0.045287927719201426,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_9292,0.004835317751535388,-0.012860103929405921,0.01159080248646185,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_9607,0.021196245272108328,0.06392186486026247,0.006931978828424357,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_9726,0.007337843278665225,-0.010532832468773259,-0.011565275408265938,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Lampanyctus,Lampanyctus tenuiformis
+ASV_9909,0.0058290821229971005,0.011306323891944626,0.005611339276216449,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,s_
+ASV_10316,-0.024547792980941292,0.05077650021604118,-0.029981890927819214,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_10317,-0.014387518075848751,0.04619155024241577,-0.009570877191217379,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_10595,-0.03010181112564301,0.0009917480928595364,0.0029615595132937004,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_10711,0.004726300693142183,-0.012856608342374265,0.010237309180760467,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_10776,-0.025835615322033052,0.05679465180858205,-0.015030741765187575,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_10901,0.005019188450824945,-0.012454216365142962,0.00967757382708686,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_10958,0.003493943107202336,-0.013380365279923413,0.011411017472942663,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Delphinidae,g_,s_
+ASV_11062,-0.019099200191908194,0.03316696821836334,-0.0010224760516295323,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_11179,-0.023934838934901462,0.00437671778767406,0.005262446003385456,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,s_
+ASV_11203,-0.019372621025294506,0.03930868956057845,-0.01350851535328655,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_11205,0.004854412322140049,-0.012574868401535473,0.010787302911793289,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Physeteridae,Physeter,Physeter catodon
+ASV_11441,0.00584454711548011,-0.013108635605672348,0.010713201985849312,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,Balaenopteridae,g_,s_
+ASV_11720,0.007710880865258634,0.02550518372178345,-0.010796184118290388,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,s_
+ASV_11771,-0.017049785649085547,0.006021064643341071,-0.014609544550098049,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_12068,-0.021938387961475514,0.03815150041714224,-0.012557901659786519,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_12079,-0.0027255966960720063,-0.007071280592148291,-0.020916387210859685,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Stenobrachius,s_
+ASV_12337,0.00024420178814322743,-0.014103528760151189,0.00663173555251054,Eukaryota,Metazoa,Chordata,Myxini,Myxiniformes,Myxinidae,Eptatretus,no_hit
+ASV_12479,0.026611215750319946,0.029694383918776383,-0.0019057440138543597,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,Diaphus,Diaphus theta
+ASV_12513,0.011488260345713572,0.007266177115282047,-0.0007693035024747355,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,Leuroglossus schmidti
+ASV_12519,0.0128539082880379,0.03677543135952785,-0.00816883800028651,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_13005,0.030865436127175568,0.02485148159200829,0.007471691981755254,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,g_,s_
+ASV_13248,0.0009238524117405162,-0.01213519874018602,0.00875620166544047,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_13552,0.0007828328398537583,-0.007705575925372986,0.008315620300136974,Eukaryota,Metazoa,Chordata,Mammalia,Cetacea,no_hit,g_,s_
+ASV_13646,0.004856924553361254,-0.012257002050243384,0.009967879536103123,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Pleuronectidae,g_,s_
+ASV_14407,0.011525755993833871,0.03297365284292405,0.0017651610510447504,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_15568,0.020563837178779423,0.019161192411831004,0.0014199873567793426,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_15569,0.016714687468379244,0.00970205643530146,0.012594093588697798,Eukaryota,Metazoa,Chordata,Actinopteri,Gadiformes,Merlucciidae,Merluccius,Merluccius productus
+ASV_15610,0.0041382090248258405,0.005021656780851501,0.008941711638830037,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,Lipolagus ochotensis
+ASV_15611,0.0050887271269715794,-0.014018950997642105,0.0076304924448323775,Eukaryota,Metazoa,Chordata,Actinopteri,Pleuronectiformes,Cyclopsettidae,Citharichthys,Citharichthys sordidus
+ASV_16188,-0.0009534013137448633,-0.0112107280417719,0.00845659862622309,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_17143,0.003385271487280383,-0.011150207773707921,0.006396791673417585,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_17160,0.012733844675235442,0.01143440018545304,0.0028993658771451604,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_17162,0.00026572323250506787,-0.00522002793076204,0.006484178071789884,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_17232,-0.008446883821501746,-0.009243280233721923,0.01054189723572994,Eukaryota,Metazoa,Chordata,Actinopteri,Perciformes,Sebastidae,Sebastes,no_hit
+ASV_18174,0.005708255029822886,-0.008696392551051391,0.011798916259324535,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_18281,-0.0032483962423842452,-0.0054557053191819915,0.0059714424863175145,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_19449,0.00010604030503056918,0.0002795308087592793,0.012358864389773247,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_19476,-0.0034675405884913297,-0.010045442571855022,-0.002141959954871003,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_19518,0.0017340291765110662,-0.007581267098435085,0.004115926704688573,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_19802,-0.0005178278162186878,-0.0066084285047927,0.005746829671783518,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_19805,0.0017340291765110662,-0.007581267098435085,0.004115926704688573,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,g_,s_
+ASV_19966,-0.006811259068300055,-0.009134995381272796,0.006500230196167359,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_20074,-0.00488098001451839,-0.00028513640113777893,0.009713888660497811,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_20238,0.0018544685587152253,-0.00939372263493141,0.002358133853603342,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,s_
+ASV_20239,-0.006642500375067347,-0.008001538497704973,0.00918033842039866,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,Engraulis,Engraulis mordax
+ASV_20277,-0.00546637555848899,-0.006185818075369644,0.0014649953364245228,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,s_
+ASV_20401,0.00695429138417164,0.004327909333180003,0.0061866189377092345,Eukaryota,Metazoa,Chordata,Actinopteri,Myctophiformes,Myctophidae,g_,s_
+ASV_20454,-0.009205395349876062,-0.011514717199572415,0.006306989650905896,Eukaryota,Metazoa,Chordata,Actinopteri,Clupeiformes,Engraulidae,g_,s_
+ASV_20464,0.0012371943370750838,-0.005799268292376071,0.0040270477915971435,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Leuroglossus,no_hit
+ASV_20601,-0.00546637555848899,-0.006185818075369644,0.0014649953364245228,Eukaryota,Metazoa,Chordata,Actinopteri,Argentiniformes,Bathylagidae,Lipolagus,s_
